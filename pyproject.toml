@@ -1,0 +1,26 @@
+[project]
+name = "Celery-Tasks"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "boto3>=1.41.2",
+    "celery>=5.5.3",
+    "kombu[sqs]>=5.5.4",
+    "psycopg2-binary>=2.9.11",
+    "redis>=7.1.0",
+    "sqlalchemy>=2.0.44",
+    "fastapi>=0.104.1",
+    "uvicorn>=0.24.0",
+    "pydantic>=2.5.0",
+    "python-dotenv>=1.0.0",
+    "supervisor==4.3.0",
+    "gunicorn==23.0.0",
+    "uvicorn-worker==0.4.0"
+]
+
+[dependency-groups]
+dev = [
+    "eventlet>=0.40.3",
+]
